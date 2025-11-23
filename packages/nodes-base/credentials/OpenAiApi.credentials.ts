@@ -74,7 +74,8 @@ export class OpenAiApi implements ICredentialType {
 	test: ICredentialTestRequest = {
 		request: {
 			baseURL: '={{$credentials?.url}}',
-			url: '/models',
+			url: '/',
+			ignoreHttpStatusErrors: true,
 		},
 	};
 
